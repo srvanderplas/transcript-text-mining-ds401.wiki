@@ -5,5 +5,5 @@ Welcome to the wiki!
 [Documentation expectations](Documentation)
 
 Useful software:
-- [OCR4all](Software/ocr4all)
-- [ocrmypdf](Software/ocrmypdf)
+- [OCR4all](ocr4all)
+- [ocrmypdf](ocrmypdf)
